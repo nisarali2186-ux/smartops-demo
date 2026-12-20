@@ -1,0 +1,10 @@
+# Demo only: alerts are grouped and visible in the Alertmanager UI but are not
+# sent anywhere. A production deployment configures receivers outside git.
+route:
+  receiver: demo-null
+  group_by: [alertname, site]
+  group_wait: 10s
+  group_interval: 1m
+  repeat_interval: 1h
+receivers:
+  - name: demo-null

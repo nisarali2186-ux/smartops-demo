@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: smartops-demo
+    folder: SmartOps Demo
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
